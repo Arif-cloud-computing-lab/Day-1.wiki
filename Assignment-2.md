@@ -1,9 +1,11 @@
 # Assignment 2
 
 ## To demonstrate communication between two PCs over virtualization
+<img width="736" height="1049" alt="Screenshot 2026-09-21 at 9 59 04 PM" src="https://github.com/user-attachments/assets/6cb982cf-b18c-435b-9bc4-c2fb660ccb90" />
 
 ### Solution
-[Assignment 2.pdf](https://github.com/user-attachments/files/32477710/Assignment.2.pdf)
+<img width="736" height="1049" alt="Screenshot 2026-09-21 at 9 59 08 PM" src="https://github.com/user-attachments/assets/dfc3e385-3c87-4992-abc9-6bdc174549d6" />
+
 
 Step 1. Create 2 VMs.
 
